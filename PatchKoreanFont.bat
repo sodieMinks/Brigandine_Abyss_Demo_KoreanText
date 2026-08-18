@@ -1,7 +1,7 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0PatchKoreanFont.ps1"
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0PatchKoreanFont.ps1"
 set ERR=%ERRORLEVEL%
 echo.
 if %ERR% neq 0 (
