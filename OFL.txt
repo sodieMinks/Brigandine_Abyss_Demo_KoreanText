@@ -1,0 +1,8 @@
+This patch embeds Noto Sans CJK KR (Copyright 2014-2021 Adobe, Google, et al.)
+licensed under the SIL Open Font License, Version 1.1.
+
+https://github.com/notofonts/noto-cjk
+https://scripts.sil.org/OFL
+
+The OFL allows the font to be bundled with this software. The font may not
+be sold by itself. The full SIL Open Font License 1.1 text applies.
