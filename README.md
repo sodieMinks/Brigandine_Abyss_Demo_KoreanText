@@ -27,6 +27,7 @@
 `z0KoreanUI_P.utoc`
 
 그런 다음 Steam에서 게임 파일의 무결성 검사를 실행하세요. 그러면 `BrigandineAbyss-Windows.pak` 파일이 정상 상태로 복구될 것입니다.
+
 ===========
 ===========
 ===========
