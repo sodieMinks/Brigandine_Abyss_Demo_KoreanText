@@ -1,10 +1,32 @@
 ﻿$ErrorActionPreference = "Stop"
 try {
-  [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
-  $OutputEncoding = [System.Text.UTF8Encoding]::new($false)
+  $utf8 = New-Object System.Text.UTF8Encoding $false
+  [Console]::OutputEncoding = $utf8
+  [Console]::InputEncoding = $utf8
+  $OutputEncoding = $utf8
+  $null = & chcp.com 65001
 } catch {}
+
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 Set-Location -LiteralPath $here
+
+Write-Host "============================================================"
+Write-Host "Brigandine Abyss Korean font patch"
+Write-Host "브리간딘 어비스 한글 폰트 패치"
+Write-Host "============================================================"
+Write-Host ""
+Write-Host "How to use / 사용법"
+Write-Host " 1. Put this whole folder inside the Steam game directory:"
+Write-Host "    steamapps\common\HPN_NPJ"
+Write-Host "    이 폴더 전체를 Steam 게임 설치 폴더 안에 넣으세요."
+Write-Host " 2. Double-click PatchKoreanFont.bat"
+Write-Host "    PatchKoreanFont.bat 을 더블클릭하세요."
+Write-Host " 3. In Options, set language to Korean."
+Write-Host "    게임 옵션에서 언어를 한국어로 설정하세요."
+Write-Host ""
+Write-Host "The folder name does not matter."
+Write-Host "폴더 이름은 상관없습니다."
+Write-Host ""
 
 $pakName = "BrigandineAbyss-Windows.pak"
 $relPak = Join-Path "BrigandineAbyss\Content\Paks" $pakName
